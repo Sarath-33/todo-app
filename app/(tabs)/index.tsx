@@ -30,9 +30,9 @@ const styles = StyleSheet.create({
   },
   text:{
     color: "#fff",
-    fontSize: 15,
+    fontSize: 14,
     fontWeight: 300,
     textAlign: "center",
-    padding: 15
+    padding: 15,
   }
 });
